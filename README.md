@@ -1,102 +1,96 @@
+# HOW TO RUN THE TOOL (MUST READ)
 
-# CARA MENJALANKAN TOOLS (WAJIB DIBACA)
-
-Tools ini menggunakan **Gemini AI (BYOK / Bring Your Own Key)**.
-Artinya: **API key TIDAK termasuk**, pembeli wajib menggunakan **API key sendiri**.
+This tool uses **Gemini AI (BYOK / Bring Your Own Key)**.
+This means: **the API key is NOT included** — buyers must use **their own API key**.
 
 
-## SYARAT SEBELUM JALAN
+## REQUIREMENTS BEFORE RUNNING
 
-Pastikan di komputer kamu sudah ada:
+Make sure your computer already has:
 
 1. **Node.js**
-   Download di: [https://nodejs.org](https://nodejs.org)
-   (disarankan versi 18 atau terbaru)
+   Download at: [https://nodejs.org](https://nodejs.org)
+   (version 18 or newer recommended)
 
 2. **Gemini API Key**
-   Ambil gratis di Google AI Studio
+   Get one for free at Google AI Studio
 
 
-## LANGKAH 1 — EXTRACT FILE
+## STEP 1 — EXTRACT THE FILE
 
-1. Download file **.zip**
-2. Extract ke folder (bebas)
-3. Buka folder hasil extract
+1. Download the **.zip** file
+2. Extract it to any folder
+3. Open the extracted folder
 
 
-## LANGKAH 2 — INSTALL DEPENDENCY
+## STEP 2 — INSTALL DEPENDENCIES
 
-1. Buka **Terminal / CMD / PowerShell**
-2. Masuk ke folder project
-3. Jalankan perintah ini:
+1. Open **Terminal / CMD / PowerShell**
+2. Go to the project folder
+3. Run this command:
 
 ```bash
 npm install
 ```
 
-Tunggu sampai selesai (hanya sekali).
+Wait until it finishes (only needed once).
 
 
 
-## LANGKAH 3 — JALANKAN TOOLS
+## STEP 3 — RUN THE TOOL
 
-Di terminal yang sama, jalankan:
+In the same terminal, run:
 
 ```bash
 npm run dev
 ```
-jika error tidak bisa npm run dev bisa lakukan cara ini : 
-## 🔑 LANGKAH tambahan : cek vite
+If you get an error and can't run npm run dev, try this:
+## 🔑 Extra step: check vite
 ```bash
 npm list vite
 ```
 
-jika hasil empty
+If the result is empty
 
-install vite : 
+install vite:
 
 ```bash
 npm install -D vite
 ```
 
-⚠️ Jangan pakai tanda kutip
-⚠️ Jangan share API key ke siapa pun
-Jika berhasil, akan muncul alamat seperti:
+⚠️ Don't use quotation marks
+⚠️ Don't share your API key with anyone
+If it works, an address like this will appear:
 
 ```
-http://localhost:5173 ( tergantung masing masing portnya )
+http://localhost:5173 (depending on your port)
 ```
 
-Buka alamat itu di browser (Chrome disarankan).
+Open that address in your browser (Chrome recommended).
 
 
-## ❗ CATATAN PENTING
+## ❗ IMPORTANT NOTES
 
-* ❌ Tools **tidak bisa dijalankan dengan klik dobel**
-* ❌ API key **tidak disediakan penjual**
-* ✅ Semua proses berjalan **di komputer kamu**
-* ✅ Biaya API mengikuti akun Gemini milik kamu sendiri
+* ❌ The tool **cannot be run by double-clicking**
+* ❌ The API key is **not provided by the seller**
+* ✅ Everything runs **on your own computer**
+* ✅ API costs follow **your own Gemini account**
 
 
-## 🧠 JIKA ERROR
+## 🧠 IF YOU GET AN ERROR
 
-**Node tidak dikenal**
-→ Node.js belum terinstall
+**Node not recognized**
+→ Node.js is not installed yet
 
 **API key error**
-→ Cek file apakah pake apikey tier 1 ( berlangganan ) atau yang free tier, kalau yang free tier ga bisa.
+→ Check whether the file uses a Tier 1 (paid/subscription) API key or the free tier — the free tier doesn't work.
 
-**Halaman kosong**
-→ Tutup terminal → jalankan ulang
+**Blank page**
+→ Close the terminal → run it again
 
 
 ## 📜 DISCLAIMER
 
-Source code dijual apa adanya.
-Penggunaan Gemini API mengikuti kebijakan Google.
-Penjual tidak bertanggung jawab atas biaya API atau penyalahgunaan oleh user.
-
-
-
-
-
+The source code is sold as-is.
+Use of the Gemini API follows Google's policies.
+The seller is not responsible for API costs or misuse by the user.
